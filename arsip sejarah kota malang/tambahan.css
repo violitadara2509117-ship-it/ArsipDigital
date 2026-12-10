@@ -1,0 +1,24 @@
+/* Tambahan untuk fitur login, admin, dan profil. File style.css tidak diubah. */
+.form-arsip input[type="password"],
+.form-arsip input[type="file"] {
+    width: 100%;
+    padding: 11px 12px;
+    border: 2px solid #c9b9a3;
+    border-radius: 6px;
+    background-color: #fffdf9;
+    color: #333333;
+    font-family: inherit;
+    font-size: 14px;
+}
+.form-arsip input[type="password"]:focus { border-color: #5b4636; outline: none; }
+
+.tombol-merah { background: #a93226; color: #fff; border: 2px solid #a93226; cursor: pointer; }
+.tombol-merah:hover { background: #8a281e; border-color: #8a281e; }
+.tombol-kecil { padding: 6px 12px; font-size: 13px; }
+.baris-aksi { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.baris-aksi form { margin: 0; }
+.foto-mini { width: 70px; height: 50px; object-fit: cover; border-radius: 4px; }
+.foto-sedang { width: 180px; height: 120px; object-fit: cover; border-radius: 6px; border: 1px solid #ddd; }
+.kotak-admin { margin: 12px 0; padding: 10px 14px; border-left: 4px solid #5b4636; background: #f3eee6; border-radius: 6px; }
+.tautan-bawah { margin-top: 16px; font-size: 14px; }
+.hanya-admin { margin-top: 8px; }

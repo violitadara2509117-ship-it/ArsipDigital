@@ -1,0 +1,16 @@
+Salin 10 foto koleksi ke folder ini, dengan nama persis seperti di database:
+
+sampul arsip.jpg
+tugu malang.jpg
+peta.jpg
+bangunan bersejarah.jpg
+museum brawijaya.jpg
+tari topeng.jpg
+alun alun kota malang.jpg
+transportasi.jpg
+candi singosari.jpg
+kayutangan.jpg
+
+Kalau folder gambar kamu sudah berisi foto-foto itu, tidak perlu diapa-apakan.
+Nama file gambar tiap koleksi tersimpan di kolom "gambar" tabel koleksi
+(bisa diubah lewat phpMyAdmin).
